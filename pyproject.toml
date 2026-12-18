@@ -37,4 +37,4 @@ dependencies = [
 ]
 
 [tool.setuptools]
-packages = ["image_inspector", "text_inspector"]
+packages = ["image_inspector", "text_inspector", "tiff_inspector"]

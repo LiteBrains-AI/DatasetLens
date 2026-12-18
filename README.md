@@ -47,6 +47,7 @@ Current development is focused on stability, inspection quality, and expanding s
 
 * Text Inspector ✅
 * Image Inspector ✅
+* TIFF Inspector ✅
 
 ### In Development
 
@@ -58,11 +59,13 @@ Current development is focused on stability, inspection quality, and expanding s
 
 * 3D Voxel
 * Point Clouds
-* TIFF
 * Audio
 * Video
 * Graph
 * NLP
+
+The TIFF Inspector analyzes `.tif` and `.tiff` files, including 2D images,
+multipage 3D stacks, page shapes, and rotation/orientation metadata.
 
 ---
 

@@ -68,7 +68,14 @@
 * Supported format validation
 * Unsupported format detection
 
-**Note:** Current version supports standard TIFF image inspection. Advanced TIFF and volume-oriented inspection are planned for future releases.
+### 3. TIFF Inspection
+
+The dedicated `TiffInspector` supports `.tif` and `.tiff` files in a single
+file or directory. It reports corrupt and unsupported files, detects
+multipage TIFFs as 3D stacks, distinguishes them from single-page 2D images,
+and summarizes page shapes and TIFF orientation/rotation metadata. For
+multipage TIFFs with differently sized pages, the per-page shapes are reported
+and the combined shape is left empty.
 
 ---
 
